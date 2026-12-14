@@ -2,15 +2,53 @@
 
 /* PROPERTIES */
 :root {--color-header: rgb(0, 105, 230);}
-:root {--color-text-header: rgb(250, 235, 250);}
+:root {--color-text-header: rgb(250, 250, 250);}
+:root {--color-underline: rgb(212, 175, 55);}
 
 /* NAVIGATION */
 
-nav {
+nav ul {
+    display: flex;
+
+}
+
+nav a[aria-current="page"] {
+    border-bottom: 3px solid var(--color-underline);
+}
+
+/* TYPOGRAPHY */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
 }
 
 /* HEADER/FOOTER */
 header, footer {
     background-color: var(--color-header);
     color: var(--color-text-header);
+    padding: 3rem 1.75rem;
+}
+
+/* RESPONSIVE */
+img {
+    max-width:1000px;
+    height: auto;
 }
