@@ -4,16 +4,50 @@
 :root {--color-header: rgb(0, 105, 230);}
 :root {--color-text-header: rgb(250, 250, 250);}
 :root {--color-underline: rgb(212, 175, 55);}
+:root {--color-highlight: rgb(200, 200, 30);}
+:root {--color-outline: rgb(140, 170, 145);}
+:root {--font-text: "Roboto Mono", "Arial", "sans-serif"}
 
 /* NAVIGATION */
 
 nav ul {
     display: flex;
-
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 0.25rem;
 }
 
 nav a[aria-current="page"] {
     border-bottom: 3px solid var(--color-underline);
+}
+
+nav a {
+    padding: 1.5rem 0.75rem;
+    margin: 1rem 5rem;
+    text-decoration: none;
+    font-weight:700;
+    color: var(--color-text-header);
+}
+
+nav a:hover, nav a:focus-visible {
+    background-color: var(--color-highlight);
+    border: 2px solid var(--color-outline);
+}
+
+.skip {
+    top: -100%;
+    position: absolute;
+    left: 0;
+    padding: 0.75rem 1.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    z-index:999;
+}
+
+.skip:focus-visible {
+    background-color: var(--color-highlight);
+    top: 0;
 }
 
 /* TYPOGRAPHY */
@@ -45,6 +79,11 @@ header, footer {
     background-color: var(--color-header);
     color: var(--color-text-header);
     padding: 3rem 1.75rem;
+}
+
+/* CONTAINER */
+.container {
+    font-family: var(--font-text);
 }
 
 /* RESPONSIVE */
