@@ -4,7 +4,7 @@
 :root {--color-header: rgb(0, 105, 230);
     --color-text-header: rgb(250, 250, 250);
     --color-underline: rgb(212, 175, 55);
-    --color-highlight: rgb(200, 200, 30);
+    --color-highlight: rgb(60, 120, 10);
     --color-outline: rgb(140, 170, 145);
     --font-text: "Roboto Mono", "Arial", "sans-serif";}
 
@@ -100,4 +100,15 @@ input, select {
     border-radius: 6px;
     padding: 0.5rem 0.75rem;
     color: inherit;
+}
+
+/* OTHER */
+.facts li {
+    font-weight:300;
+    font-size:1.2rem;
+    margin: 1.75rem;
+}
+
+table, tr, td {
+    border: 2px solid;
 }
