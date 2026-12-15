@@ -1,12 +1,12 @@
 * {box-sizing: border-box;}
 
 /* PROPERTIES */
-:root {--color-header: rgb(0, 105, 230);}
-:root {--color-text-header: rgb(250, 250, 250);}
-:root {--color-underline: rgb(212, 175, 55);}
-:root {--color-highlight: rgb(200, 200, 30);}
-:root {--color-outline: rgb(140, 170, 145);}
-:root {--font-text: "Roboto Mono", "Arial", "sans-serif"}
+:root {--color-header: rgb(0, 105, 230);
+    --color-text-header: rgb(250, 250, 250);
+    --color-underline: rgb(212, 175, 55);
+    --color-highlight: rgb(200, 200, 30);
+    --color-outline: rgb(140, 170, 145);
+    --font-text: "Roboto Mono", "Arial", "sans-serif";}
 
 /* NAVIGATION */
 
@@ -23,6 +23,7 @@ nav a[aria-current="page"] {
 }
 
 nav a {
+    display: block;
     padding: 1.5rem 0.75rem;
     margin: 1rem 5rem;
     text-decoration: none;
@@ -90,4 +91,13 @@ header, footer {
 img {
     max-width:1000px;
     height: auto;
+}
+
+/* FORM */
+input, select {
+    font-family: inherit;
+    border: 1px solid;
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    color: inherit;
 }
