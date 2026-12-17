@@ -6,7 +6,8 @@
     --color-underline: rgb(212, 175, 55);
     --color-highlight: rgb(60, 120, 10);
     --color-outline: rgb(140, 170, 145);
-    --font-text: "Roboto Mono", "Arial", "sans-serif";}
+    --font-text: "Fjalla One", "Arial", "sans-serif";
+    --font-heading: "Alfa Slab One", "Arial", "sans-serif";}
 
 /* NAVIGATION */
 
@@ -87,6 +88,11 @@ header, footer {
     font-family: var(--font-text);
 }
 
+.container h1, .container h2, .container h3 {
+    font-family: var(--font-heading);
+    font-weight: 500
+}
+
 /* RESPONSIVE */
 img {
     max-width:1000px;
@@ -106,6 +112,7 @@ input, select {
 .facts li {
     font-weight:300;
     font-size:1.2rem;
+    padding: 2rem;
     margin: 1.75rem;
 }
 
