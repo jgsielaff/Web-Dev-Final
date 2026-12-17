@@ -12,7 +12,7 @@
     <body>
         <header>
             <a href="#main" class="skip">Skip to main content</a>
-            <nav>
+            <nav class="container">
                 <ul>
                     <a href="index.html">HOME</a>
                     <a href="records.html">RECORDS</a>
@@ -45,8 +45,9 @@
                 </p>
 
                 <p>
-                    <label for="region">Select the lake/region of the state that you are most interested in</label>
+                    <label for="region">Select the lake/region of the state that you are most interested in receiving news and tips about</label>
                     <select id="region" name="region">
+                        <option value="">Lake/Region</option>
                         <option value="lake-michigan">Lake Michigan</option>
                         <option value="lake-winnebago">Lake Winnebago</option>
                         <option value="northwoods">Northwoods</option>
@@ -56,7 +57,17 @@
                     </select>
                 </p>
 
+                <fieldset>
+                    <legend>Do you have any interest in ice fishing?</legend>
 
+                    <input type="radio" id="yes" name="ice-fishing" value="yes">
+                    <label for="yes">Yes</label>
+
+                    <input type="radio" id="no" name="ice-fishing" value="no">
+                    <label for="no">No</label>
+                </fieldset>
+
+                <button type="submit">Submit</button>
             </form>
         </main>
         <footer>
